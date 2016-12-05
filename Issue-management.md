@@ -11,6 +11,8 @@ Current phase of work and common OpenLocal issues for HH v2 and CP Neighbours v1
 
 https://github.com/folklabs/openlocal/milestone/3
 
+Common features applicable to all sites should be recorded here. The legacy list of issues on the HH and VAC sites will remain as a reference, some of which may also refer to common features. 
+
 The v2 HH site milestone is:
 
 https://github.com/folklabs/hernehill.org.uk/milestone/6
